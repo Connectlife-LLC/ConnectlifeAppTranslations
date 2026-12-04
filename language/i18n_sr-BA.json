@@ -9380,9 +9380,6 @@
     "CL_CF_FM_fridge_photo_unavailable_title": "Није могуће видети фотографије. Молимо вас да проверите следеће:",
     "CL_CF_FM_fridge_photo_unavailable_content": "1. Прекидач камере у „екрану фрижидера - инвентару хране“ је искључен;\n2. Ненормална мрежна веза уређаја;\n3. Врата фрижидера нису отворена (Камера ће снимити фотографију тек након што се врата отворе, а затим затворе).",
     "CL_DV_OV_autoprogram_leveltype_none": "",
-    "CL_DV_OV_autoprogram_leveltype_none_minus": "",
-    "CL_DV_OV_autoprogram_leveltype_none_normal": "",
-    "CL_DV_OV_autoprogram_leveltype_none_plus": "",
     "CL_CF_energy_help_content_2_new": "У сезони довољног светла, и даље постоји вишак енергије након што се соларна енергија искористи за неконтролисана оптерећења. Можете повезати топлотну пумпу са системом за управљање енергијом како бисте трошили вишак зелене електричне енергије и уштедели трошкове домаћинства.",
     "CL_smart_energy_key": "1. АИ Еко",
     "air_care_helps_1_content_n": "Пратите температуру, влажност и квалитет ваздуха у целом дому у реалном времену и пружајте процене удобности и подсетнике на основу корисничких преференција.",
@@ -9459,7 +9456,6 @@
     "CL_DISH_DESIGNER_removing_steam": "Уклањање паре",
     "CL_DISH_DESIGNER_oven_not_support_recipe_heating": "Ова рерна не подржава подешавања загревања за овај рецепт.",
     "CL_DISH_DESIGNER_bake_auto_start_hint": "Овај програм ће се аутоматски покренути када ставите храну у рерну и затворите врата.",
-    "CL_DISH_DESIGNER_preheat_auto_start_hint": "Када је претходно загревање завршено, ставите храну у рерну и затворите врата. Следећи програм ће се аутоматски покренути.",
     "CL_DV_WM_SELECT_TUB_TO_USE": "Молимо вас да изаберете цев коју ћете користити.",
     "CL_family_home_management": "Управљање домом",
     "CL_family_add_new_home": "Додај нови дом",
@@ -9585,5 +9581,10 @@
     "CL_DV_HOB_settings_pop_auto_timer_tips": "Тајмер се аутоматски покреће на свакој зони када почнете са кувањем. Он бележи колико дуго је зона била укључена.",
     "CL_DV_HOB_settings_pop_auto_timer": "Аутоматски тајмер",
     "CL_family_add_a_new_home": "Додај нови дом",
-    "CL_family_enter_a_home_name": "Мој дом 1"
+    "CL_family_enter_a_home_name": "Мој дом 1",
+    "CL_DV_OV_autoprogram_leveltype_none_minus": "Ниско",
+    "CL_DV_OV_recipe_detail_Intensity_Medium_copy": "Средњи",
+    "CL_DV_OV_autoprogram_leveltype_none_plus": "Високо",
+    "CL_DISH_DESIGNER_preheat_auto_start_hint": "Овај програм обухвата све кораке печења овог рецепта. Покреће се аутоматски када ставите храну у рерну и затворите врата.",
+    "CL_DV_HOB_settings_pop_sync_control": "Синхрона контрола"
 }

@@ -9380,9 +9380,6 @@
     "CL_CF_FM_fridge_photo_unavailable_title": "امکان مشاهده عکس‌ها وجود ندارد. لطفاً موارد زیر را بررسی کنید:",
     "CL_CF_FM_fridge_photo_unavailable_content": "۱. کلید دوربین در قسمت «صفحه نمایش یخچال - موجودی مواد غذایی» خاموش است؛\n۲. اتصال شبکه دستگاه غیرعادی؛\n۳. درب یخچال باز نشده است (دوربین فقط پس از باز و بسته شدن درب عکس می‌گیرد).",
     "CL_DV_OV_autoprogram_leveltype_none": "",
-    "CL_DV_OV_autoprogram_leveltype_none_minus": "",
-    "CL_DV_OV_autoprogram_leveltype_none_normal": "",
-    "CL_DV_OV_autoprogram_leveltype_none_plus": "",
     "CL_CF_energy_help_content_2_new": "در فصلی که نور کافی وجود دارد، پس از استفاده از انرژی خورشیدی برای بارهای غیرقابل کنترل، هنوز برق مازاد وجود دارد. می‌توانید پمپ حرارتی را به سیستم مدیریت انرژی متصل کنید تا برق سبز اضافی را مصرف کند و در هزینه‌های خانوار صرفه‌جویی شود.",
     "CL_smart_energy_key": "۱. هوش مصنوعی اکو",
     "air_care_helps_1_content_n": "وضعیت دما، رطوبت و کیفیت هوای کل خانه را به صورت لحظه‌ای رصد کنید و بر اساس ترجیحات کاربر، ارزیابی‌ها و یادآوری‌های راحتی را ارائه دهید.",
@@ -9459,7 +9456,6 @@
     "CL_DISH_DESIGNER_removing_steam": "حذف بخار",
     "CL_DISH_DESIGNER_oven_not_support_recipe_heating": "این فر از تنظیمات گرمایشی این دستور غذا پشتیبانی نمی‌کند.",
     "CL_DISH_DESIGNER_bake_auto_start_hint": "این برنامه به محض اینکه غذای خود را در فر قرار دهید و درب را ببندید، به طور خودکار شروع به کار می‌کند.",
-    "CL_DISH_DESIGNER_preheat_auto_start_hint": "وقتی پیش‌گرمایش کامل شد، غذای خود را داخل فر قرار دهید و درب را ببندید. برنامه بعدی به‌طور خودکار شروع می‌شود.",
     "CL_DV_WM_SELECT_TUB_TO_USE": "لطفا لوله مورد استفاده را انتخاب کنید.",
     "CL_family_home_management": "مدیریت خانه",
     "CL_family_add_new_home": "اضافه کردن خانه جدید",
@@ -9585,5 +9581,10 @@
     "CL_DV_HOB_settings_pop_auto_timer_tips": "وقتی شروع به پخت می‌کنید، تایمر به طور خودکار روی هر منطقه شروع به کار می‌کند. این تایمر مدت زمان روشن بودن منطقه را ثبت می‌کند.",
     "CL_DV_HOB_settings_pop_auto_timer": "تایمر خودکار",
     "CL_family_add_a_new_home": "اضافه کردن خانه جدید",
-    "CL_family_enter_a_home_name": "خانه من ۱"
+    "CL_family_enter_a_home_name": "خانه من ۱",
+    "CL_DV_OV_autoprogram_leveltype_none_minus": "کم",
+    "CL_DV_OV_recipe_detail_Intensity_Medium_copy": "متوسط",
+    "CL_DV_OV_autoprogram_leveltype_none_plus": "زیاد",
+    "CL_DISH_DESIGNER_preheat_auto_start_hint": "این برنامه شامل تمام مراحل پخت این دستور غذا است. این برنامه به طور خودکار با قرار دادن غذا در فر و بستن درب آن شروع می‌شود.",
+    "CL_DV_HOB_settings_pop_sync_control": "کنترل همگام‌سازی"
 }

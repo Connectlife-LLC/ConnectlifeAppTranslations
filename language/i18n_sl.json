@@ -9380,9 +9380,6 @@
     "CL_CF_FM_fridge_photo_unavailable_title": "Fotografij ni mogoče ogledati. Preverite naslednje:",
     "CL_CF_FM_fridge_photo_unavailable_content": "1. Stikalo kamere v razdelku »zaslon hladilnika – zaloga hrane« je izklopljeno;\n2. Nenormalna omrežna povezava naprave;\n3. Vrata hladilnika niso bila odprta (kamera bo posnela fotografijo šele po odprtju in nato zaprtju vrat).",
     "CL_DV_OV_autoprogram_leveltype_none": "",
-    "CL_DV_OV_autoprogram_leveltype_none_minus": "",
-    "CL_DV_OV_autoprogram_leveltype_none_normal": "",
-    "CL_DV_OV_autoprogram_leveltype_none_plus": "",
     "CL_CF_energy_help_content_2_new": "V sezoni zadostne svetlobe še vedno ostane presežek energije, potem ko se sončna energija porabi za neobvladljive obremenitve. Toplotno črpalko lahko priključite na sistem za upravljanje z energijo, da porabite presežek zelene električne energije in prihranite pri stroških gospodinjstva.",
     "CL_smart_energy_key": "1. AI Eko",
     "air_care_helps_1_content_n": "Spremljajte temperaturo, vlažnost in kakovost zraka v celotnem domu v realnem času ter na podlagi uporabniških preferenc ocenjujte udobje in prikažite opomnike.",
@@ -9459,7 +9456,6 @@
     "CL_DISH_DESIGNER_removing_steam": "Odstranjevanje pare",
     "CL_DISH_DESIGNER_oven_not_support_recipe_heating": "Ta pečica ne podpira nastavitev segrevanja za ta recept.",
     "CL_DISH_DESIGNER_bake_auto_start_hint": "Ta program se bo samodejno zagnal, ko boste jed postavili v pečico in zaprli vrata.",
-    "CL_DISH_DESIGNER_preheat_auto_start_hint": "Ko je predgrevanje končano, postavite jed v pečico in zaprite vrata. Naslednji program se bo zagnal samodejno.",
     "CL_DV_WM_SELECT_TUB_TO_USE": "Izberite cev, ki jo boste uporabili.",
     "CL_family_home_management": "Upravljanje doma",
     "CL_family_add_new_home": "Dodaj nov dom",
@@ -9585,5 +9581,10 @@
     "CL_DV_HOB_settings_pop_auto_timer_tips": "Časovnik se na vsakem kuhalnem polju samodejno zažene, ko začnete kuhati. Meri čas, koliko časa je bilo kuhalno polje vklopljeno.",
     "CL_DV_HOB_settings_pop_auto_timer": "Samodejni časovnik",
     "CL_family_add_a_new_home": "Dodaj nov dom",
-    "CL_family_enter_a_home_name": "Moj dom 1"
+    "CL_family_enter_a_home_name": "Moj dom 1",
+    "CL_DV_OV_autoprogram_leveltype_none_minus": "Nizko",
+    "CL_DV_OV_recipe_detail_Intensity_Medium_copy": "Srednja",
+    "CL_DV_OV_autoprogram_leveltype_none_plus": "Visoko",
+    "CL_DISH_DESIGNER_preheat_auto_start_hint": "Ta program vključuje vse korake peke po tem receptu. Zažene se samodejno, ko jed postavite v pečico in zaprete vrata.",
+    "CL_DV_HOB_settings_pop_sync_control": "Sinhronsko krmiljenje"
 }

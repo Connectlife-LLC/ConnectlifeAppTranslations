@@ -9380,9 +9380,6 @@
     "CL_CF_FM_fridge_photo_unavailable_title": "Foto tidak dapat dilihat. Mohon periksa hal berikut:",
     "CL_CF_FM_fridge_photo_unavailable_content": "1. Saklar kamera di 'layar kulkas - Inventaris makanan' dimatikan;\n2. Koneksi jaringan perangkat yang tidak normal;\n3. Pintu kulkas belum dibuka (Kamera hanya akan mengambil foto setelah pintu dibuka dan kemudian ditutup).",
     "CL_DV_OV_autoprogram_leveltype_none": "",
-    "CL_DV_OV_autoprogram_leveltype_none_minus": "",
-    "CL_DV_OV_autoprogram_leveltype_none_normal": "",
-    "CL_DV_OV_autoprogram_leveltype_none_plus": "",
     "CL_CF_energy_help_content_2_new": "Pada musim dengan pencahayaan yang cukup, masih ada surplus daya setelah tenaga surya digunakan untuk beban yang tidak terkontrol. Anda dapat menghubungkan pompa panas ke sistem manajemen energi untuk mengonsumsi kelebihan listrik hijau guna menghemat pengeluaran rumah tangga.",
     "CL_smart_energy_key": "1. AI Eco",
     "air_care_helps_1_content_n": "Pantau suhu, kelembapan, dan kualitas udara di seluruh rumah secara real-time, serta berikan evaluasi kenyamanan dan pengingat berdasarkan preferensi pengguna.",
@@ -9459,7 +9456,6 @@
     "CL_DISH_DESIGNER_removing_steam": "Menghilangkan uap",
     "CL_DISH_DESIGNER_oven_not_support_recipe_heating": "Oven ini tidak mendukung pengaturan pemanasan resep ini.",
     "CL_DISH_DESIGNER_bake_auto_start_hint": "Program ini akan dimulai secara otomatis begitu Anda meletakkan makanan di dalam oven dan menutup pintunya.",
-    "CL_DISH_DESIGNER_preheat_auto_start_hint": "Setelah pemanasan selesai, masukkan makanan Anda ke dalam oven dan tutup pintunya. Program selanjutnya akan dimulai secara otomatis.",
     "CL_DV_WM_SELECT_TUB_TO_USE": "Silakan pilih tabung yang akan digunakan.",
     "CL_family_home_management": "Manajemen rumah",
     "CL_family_add_new_home": "Tambahkan rumah baru",
@@ -9585,5 +9581,10 @@
     "CL_DV_HOB_settings_pop_auto_timer_tips": "Timer akan otomatis menyala di setiap zona saat Anda mulai memasak. Timer ini akan mencatat berapa lama zona tersebut telah aktif.",
     "CL_DV_HOB_settings_pop_auto_timer": "Pengatur waktu otomatis",
     "CL_family_add_a_new_home": "Tambahkan rumah baru",
-    "CL_family_enter_a_home_name": "Rumahku 1"
+    "CL_family_enter_a_home_name": "Rumahku 1",
+    "CL_DV_OV_autoprogram_leveltype_none_minus": "Lambat",
+    "CL_DV_OV_recipe_detail_Intensity_Medium_copy": "Sedang",
+    "CL_DV_OV_autoprogram_leveltype_none_plus": "Cepat",
+    "CL_DISH_DESIGNER_preheat_auto_start_hint": "Program ini mencakup semua langkah memanggang dalam resep ini. Program ini dimulai secara otomatis saat Anda memasukkan makanan ke dalam oven dan menutup pintunya.",
+    "CL_DV_HOB_settings_pop_sync_control": "Kontrol sinkronisasi"
 }

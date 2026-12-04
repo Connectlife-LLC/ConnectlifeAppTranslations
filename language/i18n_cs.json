@@ -9380,9 +9380,6 @@
     "CL_CF_FM_fridge_photo_unavailable_title": "Nelze zobrazit fotografie. Zkontrolujte prosím následující:",
     "CL_CF_FM_fridge_photo_unavailable_content": "1. Přepínač kamery v sekci „Obrazovka lednice – Inventář potravin“ je vypnutý;\n2. Neobvyklé síťové připojení zařízení;\n3. Dveře ledničky nebyly otevřené (fotoaparát pořídí fotografii až po otevření a následném zavření dveří).",
     "CL_DV_OV_autoprogram_leveltype_none": "",
-    "CL_DV_OV_autoprogram_leveltype_none_minus": "",
-    "CL_DV_OV_autoprogram_leveltype_none_normal": "",
-    "CL_DV_OV_autoprogram_leveltype_none_plus": "",
     "CL_CF_energy_help_content_2_new": "V sezóně s dostatečným světlem stále zbývá přebytečná energie i po využití solární energie pro neregulovatelné zátěže. Tepelné čerpadlo můžete připojit k systému energetického managementu a spotřebovávat tak přebytečnou zelenou elektřinu a ušetřit tak výdaje domácnosti.",
     "CL_smart_energy_key": "1. AI Eco",
     "air_care_helps_1_content_n": "Sledujte teplotu, vlhkost a kvalitu vzduchu v celém domě v reálném čase a poskytujte hodnocení komfortu a připomenutí na základě preferencí uživatelů.",
@@ -9459,7 +9456,6 @@
     "CL_DISH_DESIGNER_removing_steam": "Odstranění páry",
     "CL_DISH_DESIGNER_oven_not_support_recipe_heating": "Tato trouba nepodporuje nastavení ohřevu pro tento recept.",
     "CL_DISH_DESIGNER_bake_auto_start_hint": "Tento program se spustí automaticky, jakmile vložíte jídlo do trouby a zavřete dvířka.",
-    "CL_DISH_DESIGNER_preheat_auto_start_hint": "Po dokončení předehřívání vložte jídlo do trouby a zavřete dvířka. Další program se spustí automaticky.",
     "CL_DV_WM_SELECT_TUB_TO_USE": "Vyberte prosím trubici, kterou chcete použít.",
     "CL_family_home_management": "Správa domácnosti",
     "CL_family_add_new_home": "Přidat nový domov",
@@ -9585,5 +9581,9 @@
     "CL_DV_HOB_settings_pop_auto_timer_tips": "Časovač se na každé zóně automaticky spustí, když začnete vařit. Sleduje, jak dlouho je zóna zapnutá.",
     "CL_DV_HOB_settings_pop_auto_timer": "Automatický časovač",
     "CL_family_add_a_new_home": "Přidat nový domov",
-    "CL_family_enter_a_home_name": "Můj domov 1"
+    "CL_family_enter_a_home_name": "Můj domov 1",
+    "CL_DV_OV_autoprogram_leveltype_none_minus": "Nízký",
+    "CL_DV_OV_recipe_detail_Intensity_Medium_copy": "Střední",
+    "CL_DV_OV_autoprogram_leveltype_none_plus": "Vysoký",
+    "CL_DISH_DESIGNER_preheat_auto_start_hint": "Tento program zahrnuje všechny kroky pečení podle tohoto receptu. Spustí se automaticky, jakmile vložíte jídlo do trouby a zavřete dvířka."
 }

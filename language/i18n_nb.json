@@ -9380,9 +9380,6 @@
     "CL_CF_FM_fridge_photo_unavailable_title": "Kan ikke se bilder. Vennligst sjekk følgende:",
     "CL_CF_FM_fridge_photo_unavailable_content": "1. Kamerabryteren i 'kjøleskapsskjerm - Matinventar' er slått av;\n2. Unormal nettverkstilkobling for enheten;\n3. Kjøleskapsdøren har ikke blitt åpnet (Kameraet tar bare et bilde etter at døren er åpnet og deretter lukket).",
     "CL_DV_OV_autoprogram_leveltype_none": "",
-    "CL_DV_OV_autoprogram_leveltype_none_minus": "",
-    "CL_DV_OV_autoprogram_leveltype_none_normal": "",
-    "CL_DV_OV_autoprogram_leveltype_none_plus": "",
     "CL_CF_energy_help_content_2_new": "I sesongen med tilstrekkelig lys er det fortsatt overskuddsstrøm etter at solenergien er brukt til ukontrollerbare belastninger. Du kan koble varmepumpen til energistyringssystemet for å forbruke overflødig grønn strøm og dermed spare husholdningsutgifter.",
     "CL_smart_energy_key": "1. AI Eco",
     "air_care_helps_1_content_n": "Overvåk temperatur, fuktighet og luftkvalitetsstatus i hele hjemmet i sanntid, og gi komfortevalueringer og påminnelser basert på brukerpreferanser.",
@@ -9459,7 +9456,6 @@
     "CL_DISH_DESIGNER_removing_steam": "Fjerning av damp",
     "CL_DISH_DESIGNER_oven_not_support_recipe_heating": "Denne ovnen støtter ikke varmeinnstillingene i denne oppskriften.",
     "CL_DISH_DESIGNER_bake_auto_start_hint": "Dette programmet starter automatisk når du setter maten i ovnen og lukker døren.",
-    "CL_DISH_DESIGNER_preheat_auto_start_hint": "Når forvarmingen er ferdig, setter du maten i ovnen og lukker døren. Neste program starter automatisk.",
     "CL_DV_WM_SELECT_TUB_TO_USE": "Vennligst velg røret som skal brukes.",
     "CL_family_home_management": "Hjemmeadministrasjon",
     "CL_family_add_new_home": "Legg til nytt hjem",
@@ -9585,5 +9581,10 @@
     "CL_DV_HOB_settings_pop_auto_timer_tips": "En timer starter automatisk på hver sone når du begynner å lage mat. Den holder oversikt over hvor lenge sonen har vært på.",
     "CL_DV_HOB_settings_pop_auto_timer": "Automatisk timer",
     "CL_family_add_a_new_home": "Legg til et nytt hjem",
-    "CL_family_enter_a_home_name": "Mitt hjem 1"
+    "CL_family_enter_a_home_name": "Mitt hjem 1",
+    "CL_DV_OV_autoprogram_leveltype_none_minus": "Lavt",
+    "CL_DV_OV_recipe_detail_Intensity_Medium_copy": "Medium",
+    "CL_DV_OV_autoprogram_leveltype_none_plus": "Høyt",
+    "CL_DISH_DESIGNER_preheat_auto_start_hint": "Dette programmet inkluderer alle steketrinnene i denne oppskriften. Det starter automatisk når du setter maten i ovnen og lukker døren.",
+    "CL_DV_HOB_settings_pop_sync_control": "Synkronkontroll"
 }

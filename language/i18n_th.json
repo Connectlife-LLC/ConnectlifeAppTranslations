@@ -9380,9 +9380,6 @@
     "CL_CF_FM_fridge_photo_unavailable_title": "ไม่สามารถดูรูปภาพได้ โปรดตรวจสอบสิ่งต่อไปนี้:",
     "CL_CF_FM_fridge_photo_unavailable_content": "1. สวิตช์กล้องใน 'หน้าจอตู้เย็น - สินค้าคงคลังอาหาร' ปิดอยู่\n2. การเชื่อมต่อเครือข่ายของอุปกรณ์ผิดปกติ;\n3. ประตูตู้เย็นยังไม่เคยถูกเปิด (กล้องจะถ่ายภาพก็ต่อเมื่อประตูถูกเปิดและปิดแล้วเท่านั้น)",
     "CL_DV_OV_autoprogram_leveltype_none": "",
-    "CL_DV_OV_autoprogram_leveltype_none_minus": "",
-    "CL_DV_OV_autoprogram_leveltype_none_normal": "",
-    "CL_DV_OV_autoprogram_leveltype_none_plus": "",
     "CL_CF_energy_help_content_2_new": "ในช่วงฤดูที่มีแสงสว่างเพียงพอ ยังคงมีพลังงานส่วนเกินหลังจากใช้พลังงานแสงอาทิตย์สำหรับโหลดที่ไม่สามารถควบคุมได้ คุณสามารถเชื่อมต่อปั๊มความร้อนเข้ากับระบบจัดการพลังงานเพื่อใช้ไฟฟ้าสีเขียวส่วนเกินเพื่อประหยัดค่าใช้จ่ายในครัวเรือนได้",
     "CL_smart_energy_key": "1. AI Eco",
     "air_care_helps_1_content_n": "ตรวจสอบอุณหภูมิ ความชื้น และคุณภาพอากาศของบ้านทั้งหลังแบบเรียลไทม์ พร้อมทั้งประเมินความสะดวกสบายและแจ้งเตือนตามความต้องการของผู้ใช้",
@@ -9459,7 +9456,6 @@
     "CL_DISH_DESIGNER_removing_steam": "การกำจัดไอน้ำ",
     "CL_DISH_DESIGNER_oven_not_support_recipe_heating": "เตาอบนี้ไม่รองรับการตั้งค่าความร้อนตามสูตรนี้",
     "CL_DISH_DESIGNER_bake_auto_start_hint": "โปรแกรมนี้จะเริ่มทำงานโดยอัตโนมัติเมื่อคุณนำอาหารใส่เตาอบและปิดประตู",
-    "CL_DISH_DESIGNER_preheat_auto_start_hint": "เมื่อการอุ่นเครื่องเสร็จสมบูรณ์แล้ว ให้นำอาหารใส่เตาอบและปิดประตู เตาอบจะเริ่มทำงานโปรแกรมถัดไปโดยอัตโนมัติ",
     "CL_DV_WM_SELECT_TUB_TO_USE": "โปรดเลือกหลอดที่ต้องการใช้",
     "CL_family_home_management": "การจัดการบ้าน",
     "CL_family_add_new_home": "เพิ่มบ้านหลังใหม่",
@@ -9585,5 +9581,10 @@
     "CL_DV_HOB_settings_pop_auto_timer_tips": "เมื่อคุณเริ่มทำอาหาร ระบบจะเริ่มทำงานอัตโนมัติในแต่ละโซน และจะบันทึกระยะเวลาที่แต่ละโซนเปิดใช้งานอยู่",
     "CL_DV_HOB_settings_pop_auto_timer": "ตัวจับเวลาอัตโนมัติ",
     "CL_family_add_a_new_home": "เพิ่มบ้านหลังใหม่",
-    "CL_family_enter_a_home_name": "บ้านของฉัน 1"
+    "CL_family_enter_a_home_name": "บ้านของฉัน 1",
+    "CL_DV_OV_autoprogram_leveltype_none_minus": "ต่ำ",
+    "CL_DV_OV_recipe_detail_Intensity_Medium_copy": "ปานกลาง",
+    "CL_DV_OV_autoprogram_leveltype_none_plus": "สูง",
+    "CL_DISH_DESIGNER_preheat_auto_start_hint": "โปรแกรมนี้ประกอบด้วยขั้นตอนการอบทั้งหมดของสูตรนี้ โดยจะเริ่มทำงานโดยอัตโนมัติเมื่อคุณใส่อาหารลงในเตาอบและปิดประตู",
+    "CL_DV_HOB_settings_pop_sync_control": "การควบคุมแบบซิงโคร"
 }
