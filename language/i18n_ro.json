@@ -9380,9 +9380,6 @@
     "CL_CF_FM_fridge_photo_unavailable_title": "Nu se pot vizualiza fotografiile. Vă rugăm să verificați următoarele:",
     "CL_CF_FM_fridge_photo_unavailable_content": "1. Comutatorul camerei din „ecranul frigiderului - Inventar alimentar” este oprit;\n2. Conexiune anormală la rețea a dispozitivului;\n3. Ușa frigiderului nu a fost deschisă (Camera va face o fotografie doar după ce ușa este deschisă și ulterior închisă).",
     "CL_DV_OV_autoprogram_leveltype_none": "",
-    "CL_DV_OV_autoprogram_leveltype_none_minus": "",
-    "CL_DV_OV_autoprogram_leveltype_none_normal": "",
-    "CL_DV_OV_autoprogram_leveltype_none_plus": "",
     "CL_CF_energy_help_content_2_new": "În sezonul cu lumină suficientă, există încă un surplus de energie după ce energia solară este utilizată pentru sarcini incontrolabile. Puteți conecta pompa de căldură la sistemul de gestionare a energiei pentru a consuma excesul de energie verde și a economisi cheltuielile gospodăriei.",
     "CL_smart_energy_key": "1. AI Eco",
     "air_care_helps_1_content_n": "Monitorizați temperatura, umiditatea și calitatea aerului în întreaga locuință în timp real și oferiți evaluări ale confortului și mementouri bazate pe preferințele utilizatorului.",
@@ -9459,7 +9456,6 @@
     "CL_DISH_DESIGNER_removing_steam": "Îndepărtarea aburului",
     "CL_DISH_DESIGNER_oven_not_support_recipe_heating": "Acest cuptor nu este compatibil cu setările de încălzire pentru această rețetă.",
     "CL_DISH_DESIGNER_bake_auto_start_hint": "Acest program va porni automat odată ce introduceți mâncarea în cuptor și închideți ușa.",
-    "CL_DISH_DESIGNER_preheat_auto_start_hint": "Când preîncălzirea este completă, introduceți mâncarea în cuptor și închideți ușa. Următorul program va porni automat.",
     "CL_DV_WM_SELECT_TUB_TO_USE": "Vă rugăm să selectați tubul care va fi utilizat.",
     "CL_family_home_management": "Administrarea locuinței",
     "CL_family_add_new_home": "Adăugați o casă nouă",
@@ -9585,5 +9581,10 @@
     "CL_DV_HOB_settings_pop_auto_timer_tips": "Un cronometru pornește automat pe fiecare zonă atunci când începeți să gătiți. Acesta înregistrează durata de timp în care zona a fost pornită.",
     "CL_DV_HOB_settings_pop_auto_timer": "Cronometru automat",
     "CL_family_add_a_new_home": "Adăugați o casă nouă",
-    "CL_family_enter_a_home_name": "Casa mea 1"
+    "CL_family_enter_a_home_name": "Casa mea 1",
+    "CL_DV_OV_autoprogram_leveltype_none_minus": "Lent",
+    "CL_DV_OV_recipe_detail_Intensity_Medium_copy": "Mediu",
+    "CL_DV_OV_autoprogram_leveltype_none_plus": "Rapid",
+    "CL_DISH_DESIGNER_preheat_auto_start_hint": "Acest program include toți pașii de coacere ai acestei rețete. Pornește automat când introduceți mâncarea în cuptor și închideți ușa.",
+    "CL_DV_HOB_settings_pop_sync_control": "Control sincronizat"
 }

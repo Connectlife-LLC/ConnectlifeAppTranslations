@@ -9380,9 +9380,6 @@
     "CL_CF_FM_fridge_photo_unavailable_title": "Không thể xem ảnh. Vui lòng kiểm tra những điều sau:",
     "CL_CF_FM_fridge_photo_unavailable_content": "1. Công tắc camera trong 'màn hình tủ lạnh - Kiểm kê thực phẩm' đang tắt;\n2. Kết nối mạng thiết bị bất thường;\n3. Cửa tủ lạnh chưa được mở (Máy ảnh chỉ chụp ảnh sau khi cửa được mở và đóng lại).",
     "CL_DV_OV_autoprogram_leveltype_none": "",
-    "CL_DV_OV_autoprogram_leveltype_none_minus": "",
-    "CL_DV_OV_autoprogram_leveltype_none_normal": "",
-    "CL_DV_OV_autoprogram_leveltype_none_plus": "",
     "CL_CF_energy_help_content_2_new": "Vào mùa có đủ ánh sáng, vẫn còn lượng điện dư thừa sau khi sử dụng điện mặt trời cho các tải không thể kiểm soát. Bạn có thể kết nối bơm nhiệt với hệ thống quản lý năng lượng để tiêu thụ lượng điện xanh dư thừa, giúp tiết kiệm chi phí sinh hoạt.",
     "CL_smart_energy_key": "1. Hệ sinh thái AI",
     "air_care_helps_1_content_n": "Theo dõi nhiệt độ, độ ẩm và chất lượng không khí toàn bộ ngôi nhà trong thời gian thực, đồng thời cung cấp đánh giá về mức độ thoải mái và nhắc nhở dựa trên sở thích của người dùng.",
@@ -9459,7 +9456,6 @@
     "CL_DISH_DESIGNER_removing_steam": "Loại bỏ hơi nước",
     "CL_DISH_DESIGNER_oven_not_support_recipe_heating": "Lò nướng này không hỗ trợ các chế độ nhiệt độ được nêu trong công thức này.",
     "CL_DISH_DESIGNER_bake_auto_start_hint": "Chương trình này sẽ tự động khởi động ngay khi bạn đặt thức ăn vào lò và đóng cửa lại.",
-    "CL_DISH_DESIGNER_preheat_auto_start_hint": "Khi quá trình làm nóng hoàn tất, đặt thức ăn vào lò và đóng cửa lại. Chương trình tiếp theo sẽ tự động bắt đầu.",
     "CL_DV_WM_SELECT_TUB_TO_USE": "Vui lòng chọn loại tuýp cần sử dụng.",
     "CL_family_home_management": "Quản lý nhà cửa",
     "CL_family_add_new_home": "Thêm nhà mới",
@@ -9585,5 +9581,10 @@
     "CL_DV_HOB_settings_pop_auto_timer_tips": "Bộ hẹn giờ sẽ tự động khởi động trên mỗi vùng nấu khi bạn bắt đầu nấu. Nó sẽ ghi lại thời gian vùng nấu đã hoạt động.",
     "CL_DV_HOB_settings_pop_auto_timer": "Hẹn giờ tự động",
     "CL_family_add_a_new_home": "Thêm một ngôi nhà mới",
-    "CL_family_enter_a_home_name": "Nhà của tôi 1"
+    "CL_family_enter_a_home_name": "Nhà của tôi 1",
+    "CL_DV_OV_autoprogram_leveltype_none_minus": "",
+    "CL_DV_OV_recipe_detail_Intensity_Medium_copy": "",
+    "CL_DV_OV_autoprogram_leveltype_none_plus": "",
+    "CL_DISH_DESIGNER_preheat_auto_start_hint": "Chương trình này bao gồm tất cả các bước nướng của công thức này. Nó sẽ tự động bắt đầu khi bạn cho thức ăn vào lò và đóng cửa lại.",
+    "CL_DV_HOB_settings_pop_sync_control": "Điều khiển đồng bộ"
 }

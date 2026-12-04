@@ -9380,9 +9380,6 @@
     "CL_CF_FM_fridge_photo_unavailable_title": "No se pueden ver las fotos. Por favor, compruebe lo siguiente:",
     "CL_CF_FM_fridge_photo_unavailable_content": "1. El interruptor de la cámara en 'pantalla del refrigerador - inventario de alimentos' está apagado;\n2. Conexión de red anormal del dispositivo;\n3. La puerta del refrigerador no se ha abierto (la cámara solo tomará una foto después de que la puerta se abra y se cierre posteriormente).",
     "CL_DV_OV_autoprogram_leveltype_none": "",
-    "CL_DV_OV_autoprogram_leveltype_none_minus": "",
-    "CL_DV_OV_autoprogram_leveltype_none_normal": "",
-    "CL_DV_OV_autoprogram_leveltype_none_plus": "",
     "CL_CF_energy_help_content_2_new": "En épocas de abundante luz solar, aún queda un excedente de energía tras cubrir las necesidades energéticas no controladas. Puedes conectar la bomba de calor al sistema de gestión energética para aprovechar el excedente de electricidad verde y así ahorrar en la factura de la luz.",
     "CL_smart_energy_key": "1. Economía de la IA",
     "air_care_helps_1_content_n": "Supervisa la temperatura, la humedad y la calidad del aire de toda la vivienda en tiempo real, y proporciona evaluaciones de confort y recordatorios basados ​​en las preferencias del usuario.",
@@ -9459,7 +9456,6 @@
     "CL_DISH_DESIGNER_removing_steam": "Eliminando vapor",
     "CL_DISH_DESIGNER_oven_not_support_recipe_heating": "Este horno no admite la configuración de temperatura de esta receta.",
     "CL_DISH_DESIGNER_bake_auto_start_hint": "Este programa se iniciará automáticamente una vez que coloque la comida en el horno y cierre la puerta.",
-    "CL_DISH_DESIGNER_preheat_auto_start_hint": "Cuando el horno esté precalentado, coloque la comida en el horno y cierre la puerta. El siguiente programa se iniciará automáticamente.",
     "CL_DV_WM_SELECT_TUB_TO_USE": "Seleccione el tubo que desea utilizar.",
     "CL_family_home_management": "Administración del hogar",
     "CL_family_add_new_home": "Agregar nueva casa",
@@ -9585,5 +9581,10 @@
     "CL_DV_HOB_settings_pop_auto_timer_tips": "Al comenzar a cocinar, se inicia automáticamente un temporizador en cada zona. Este temporizador registra cuánto tiempo ha estado encendida cada zona.",
     "CL_DV_HOB_settings_pop_auto_timer": "Temporizador automático",
     "CL_family_add_a_new_home": "Agregar una nueva casa",
-    "CL_family_enter_a_home_name": "Mi casa 1"
+    "CL_family_enter_a_home_name": "Mi casa 1",
+    "CL_DV_OV_autoprogram_leveltype_none_minus": "Bajo",
+    "CL_DV_OV_recipe_detail_Intensity_Medium_copy": "Media",
+    "CL_DV_OV_autoprogram_leveltype_none_plus": "Alto",
+    "CL_DISH_DESIGNER_preheat_auto_start_hint": "Este programa incluye todos los pasos de horneado de esta receta. Se inicia automáticamente al introducir la comida en el horno y cerrar la puerta.",
+    "CL_DV_HOB_settings_pop_sync_control": "Control sincronizado"
 }

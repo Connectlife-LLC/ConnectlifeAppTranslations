@@ -9380,9 +9380,6 @@
     "CL_CF_FM_fridge_photo_unavailable_title": "Impossible de visualiser les photos. Veuillez vérifier les points suivants :",
     "CL_CF_FM_fridge_photo_unavailable_content": "1. Le commutateur de la caméra dans « écran du réfrigérateur - inventaire des aliments » est désactivé ;\n2. Connexion réseau anormale de l'appareil ;\n3. La porte du réfrigérateur n'a pas été ouverte (l'appareil photo ne prendra une photo qu'après l'ouverture puis la fermeture de la porte).",
     "CL_DV_OV_autoprogram_leveltype_none": "",
-    "CL_DV_OV_autoprogram_leveltype_none_minus": "",
-    "CL_DV_OV_autoprogram_leveltype_none_normal": "",
-    "CL_DV_OV_autoprogram_leveltype_none_plus": "",
     "CL_CF_energy_help_content_2_new": "Durant la saison d'ensoleillement suffisant, l'énergie solaire produit un surplus après l'alimentation des charges non contrôlables. Vous pouvez raccorder la pompe à chaleur au système de gestion de l'énergie afin d'utiliser ce surplus d'électricité verte et ainsi réduire vos factures d'énergie.",
     "CL_smart_energy_key": "1. IA Éco",
     "air_care_helps_1_content_n": "Surveillez en temps réel la température, l'humidité et la qualité de l'air de toute la maison, et fournissez des évaluations de confort et des rappels en fonction des préférences de l'utilisateur.",
@@ -9459,7 +9456,6 @@
     "CL_DISH_DESIGNER_removing_steam": "Élimination de la vapeur",
     "CL_DISH_DESIGNER_oven_not_support_recipe_heating": "Ce four ne prend pas en charge les réglages de chauffage de cette recette.",
     "CL_DISH_DESIGNER_bake_auto_start_hint": "Ce programme démarrera automatiquement une fois que vous aurez placé vos aliments dans le four et fermé la porte.",
-    "CL_DISH_DESIGNER_preheat_auto_start_hint": "Une fois le préchauffage terminé, placez vos aliments dans le four et fermez la porte. Le programme suivant démarrera automatiquement.",
     "CL_DV_WM_SELECT_TUB_TO_USE": "Veuillez sélectionner le tube à utiliser.",
     "CL_family_home_management": "Gestion du foyer",
     "CL_family_add_new_home": "Ajouter une nouvelle maison",
@@ -9585,5 +9581,9 @@
     "CL_DV_HOB_settings_pop_auto_timer_tips": "Un minuteur se déclenche automatiquement sur chaque zone dès le début de la cuisson. Il enregistre la durée de fonctionnement de chaque zone.",
     "CL_DV_HOB_settings_pop_auto_timer": "Minuteur automatique",
     "CL_family_add_a_new_home": "Ajouter une nouvelle maison",
-    "CL_family_enter_a_home_name": "Ma maison 1"
+    "CL_family_enter_a_home_name": "Ma maison 1",
+    "CL_DV_OV_autoprogram_leveltype_none_minus": "Bas",
+    "CL_DV_OV_recipe_detail_Intensity_Medium_copy": "Moyen",
+    "CL_DV_OV_autoprogram_leveltype_none_plus": "Haut",
+    "CL_DISH_DESIGNER_preheat_auto_start_hint": "Ce programme inclut toutes les étapes de cuisson de cette recette. Il démarre automatiquement lorsque vous enfournez vos aliments et fermez la porte."
 }

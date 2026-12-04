@@ -9380,9 +9380,6 @@
     "CL_CF_FM_fridge_photo_unavailable_title": "Kan ikke se billeder. Tjek venligst følgende:",
     "CL_CF_FM_fridge_photo_unavailable_content": "1. Kamerakontakten i 'køleskabsskærm - Fødevareopgørelse' er slukket;\n2. Unormal enhed netværksforbindelse;\n3. Køleskabsdøren er ikke blevet åbnet (Kameraet tager først et billede, når døren er åbnet og derefter lukket).",
     "CL_DV_OV_autoprogram_leveltype_none": "",
-    "CL_DV_OV_autoprogram_leveltype_none_minus": "",
-    "CL_DV_OV_autoprogram_leveltype_none_normal": "",
-    "CL_DV_OV_autoprogram_leveltype_none_plus": "",
     "CL_CF_energy_help_content_2_new": "I sæsonen med tilstrækkeligt lys er der stadig overskydende strøm, efter at solenergien er brugt til ukontrollerbare belastninger. Du kan tilslutte varmepumpen til energistyringssystemet for at forbruge overskydende grøn elektricitet og dermed spare husholdningsudgifter.",
     "CL_smart_energy_key": "1. AI Eco",
     "air_care_helps_1_content_n": "Overvåg temperatur, luftfugtighed og luftkvalitetsstatus i hele hjemmet i realtid, og giv komfortevalueringer og påmindelser baseret på brugerpræferencer.",
@@ -9459,7 +9456,6 @@
     "CL_DISH_DESIGNER_removing_steam": "Fjerner damp",
     "CL_DISH_DESIGNER_oven_not_support_recipe_heating": "Denne ovn understøtter ikke opvarmningsindstillingerne i denne opskrift.",
     "CL_DISH_DESIGNER_bake_auto_start_hint": "Dette program starter automatisk, når du sætter maden i ovnen og lukker døren.",
-    "CL_DISH_DESIGNER_preheat_auto_start_hint": "Når forvarmningen er færdig, skal du sætte maden i ovnen og lukke døren. Det næste program starter automatisk.",
     "CL_DV_WM_SELECT_TUB_TO_USE": "Vælg venligst det rør, der skal bruges.",
     "CL_family_home_management": "Hjemmeadministration",
     "CL_family_add_new_home": "Tilføj nyt hjem",
@@ -9585,5 +9581,9 @@
     "CL_DV_HOB_settings_pop_auto_timer_tips": "En timer starter automatisk på hver zone, når du begynder at lave mad. Den holder styr på, hvor længe zonen har været tændt.",
     "CL_DV_HOB_settings_pop_auto_timer": "Automatisk timer",
     "CL_family_add_a_new_home": "Tilføj et nyt hjem",
-    "CL_family_enter_a_home_name": "Mit hjem 1"
+    "CL_family_enter_a_home_name": "Mit hjem 1",
+    "CL_DV_OV_autoprogram_leveltype_none_minus": "Lav",
+    "CL_DV_OV_recipe_detail_Intensity_Medium_copy": "Medium",
+    "CL_DV_OV_autoprogram_leveltype_none_plus": "Høj",
+    "CL_DISH_DESIGNER_preheat_auto_start_hint": "Dette program inkluderer alle bagetrin i denne opskrift. Det starter automatisk, når du sætter maden i ovnen og lukker døren."
 }

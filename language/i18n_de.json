@@ -9380,9 +9380,6 @@
     "CL_CF_FM_fridge_photo_unavailable_title": "Fotos können nicht angezeigt werden. Bitte überprüfen Sie Folgendes:",
     "CL_CF_FM_fridge_photo_unavailable_content": "1. Der Kameraschalter im Menü „Kühlschrankbildschirm – Lebensmittelbestand“ ist ausgeschaltet;\n2. Abnormale Geräte-Netzwerkverbindung;\n3. Die Kühlschranktür wurde nicht geöffnet (Die Kamera macht erst dann ein Foto, wenn die Tür geöffnet und anschließend wieder geschlossen wurde).",
     "CL_DV_OV_autoprogram_leveltype_none": "",
-    "CL_DV_OV_autoprogram_leveltype_none_minus": "",
-    "CL_DV_OV_autoprogram_leveltype_none_normal": "",
-    "CL_DV_OV_autoprogram_leveltype_none_plus": "",
     "CL_CF_energy_help_content_2_new": "In sonnenreichen Zeiten bleibt nach der Deckung unkontrollierbarer Lasten durch Solarstrom oft noch überschüssige Energie übrig. Diese kann durch Anschluss der Wärmepumpe an das Energiemanagementsystem genutzt werden, um den überschüssigen Ökostrom zu verwenden und so Haushaltskosten zu sparen.",
     "CL_smart_energy_key": "1. KI-Ökonomie",
     "air_care_helps_1_content_n": "Überwachen Sie Temperatur, Luftfeuchtigkeit und Luftqualität im gesamten Haus in Echtzeit und geben Sie Komfortbewertungen und Hinweise basierend auf den Benutzerpräferenzen.",
@@ -9459,7 +9456,6 @@
     "CL_DISH_DESIGNER_removing_steam": "Dampf entfernen",
     "CL_DISH_DESIGNER_oven_not_support_recipe_heating": "Dieser Backofen unterstützt die Heizeinstellungen dieses Rezepts nicht.",
     "CL_DISH_DESIGNER_bake_auto_start_hint": "Dieses Programm startet automatisch, sobald Sie Ihre Speisen in den Ofen geben und die Tür schließen.",
-    "CL_DISH_DESIGNER_preheat_auto_start_hint": "Sobald der Vorheizvorgang abgeschlossen ist, legen Sie Ihr Essen in den Ofen und schließen Sie die Tür. Das nächste Programm startet automatisch.",
     "CL_DV_WM_SELECT_TUB_TO_USE": "Bitte wählen Sie das zu verwendende Rohr aus.",
     "CL_family_home_management": "Hausverwaltung",
     "CL_family_add_new_home": "Neues Zuhause hinzufügen",
@@ -9585,5 +9581,9 @@
     "CL_DV_HOB_settings_pop_auto_timer_tips": "Beim Starten des Kochvorgangs beginnt auf jeder Kochzone automatisch ein Timer. Dieser misst die Betriebsdauer der jeweiligen Kochzone.",
     "CL_DV_HOB_settings_pop_auto_timer": "Automatischer Timer",
     "CL_family_add_a_new_home": "Füge ein neues Zuhause hinzu",
-    "CL_family_enter_a_home_name": "Mein Zuhause 1"
+    "CL_family_enter_a_home_name": "Mein Zuhause 1",
+    "CL_DV_OV_autoprogram_leveltype_none_minus": "Niedrig",
+    "CL_DV_OV_recipe_detail_Intensity_Medium_copy": "Mittel",
+    "CL_DV_OV_autoprogram_leveltype_none_plus": "Hoch",
+    "CL_DISH_DESIGNER_preheat_auto_start_hint": "Dieses Programm umfasst alle Backschritte dieses Rezepts. Es startet automatisch, sobald Sie Ihre Speisen in den Ofen geben und die Tür schließen."
 }

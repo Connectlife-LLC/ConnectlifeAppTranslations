@@ -9380,9 +9380,6 @@
     "CL_CF_FM_fridge_photo_unavailable_title": "Impossibile visualizzare le foto. Si prega di verificare quanto segue:",
     "CL_CF_FM_fridge_photo_unavailable_content": "1. L'interruttore della telecamera in \"Schermo frigorifero - Inventario alimenti\" è disattivato;\n2. Connessione di rete anomala del dispositivo;\n3. La porta del frigorifero non è stata aperta (la fotocamera scatterà una foto solo dopo che la porta sarà stata aperta e successivamente richiusa).",
     "CL_DV_OV_autoprogram_leveltype_none": "",
-    "CL_DV_OV_autoprogram_leveltype_none_minus": "",
-    "CL_DV_OV_autoprogram_leveltype_none_normal": "",
-    "CL_DV_OV_autoprogram_leveltype_none_plus": "",
     "CL_CF_energy_help_content_2_new": "Nella stagione con sufficiente luce solare, dopo aver utilizzato l'energia solare per i carichi incontrollati, rimane ancora un surplus di energia. È possibile collegare la pompa di calore al sistema di gestione energetica per consumare l'elettricità verde in eccesso e risparmiare sulle spese domestiche.",
     "CL_smart_energy_key": "1. Eco dell'IA",
     "air_care_helps_1_content_n": "Monitora in tempo reale la temperatura, l'umidità e la qualità dell'aria in tutta la casa e fornisci valutazioni del comfort e promemoria basati sulle preferenze dell'utente.",
@@ -9459,7 +9456,6 @@
     "CL_DISH_DESIGNER_removing_steam": "Rimozione del vapore",
     "CL_DISH_DESIGNER_oven_not_support_recipe_heating": "Questo forno non supporta le impostazioni di riscaldamento indicate in questa ricetta.",
     "CL_DISH_DESIGNER_bake_auto_start_hint": "Questo programma si avvierà automaticamente non appena inserirete il cibo nel forno e chiuderete lo sportello.",
-    "CL_DISH_DESIGNER_preheat_auto_start_hint": "Al termine del preriscaldamento, inserite gli alimenti nel forno e chiudete lo sportello. Il programma successivo si avvierà automaticamente.",
     "CL_DV_WM_SELECT_TUB_TO_USE": "Seleziona il tubo da utilizzare.",
     "CL_family_home_management": "Gestione domestica",
     "CL_family_add_new_home": "Aggiungi una nuova casa",
@@ -9585,5 +9581,10 @@
     "CL_DV_HOB_settings_pop_auto_timer_tips": "Un timer si avvia automaticamente su ciascuna zona di cottura all'inizio della preparazione. Il timer tiene traccia della durata di funzionamento di quella zona.",
     "CL_DV_HOB_settings_pop_auto_timer": "Timer automatico",
     "CL_family_add_a_new_home": "Aggiungi una nuova casa",
-    "CL_family_enter_a_home_name": "La mia casa 1"
+    "CL_family_enter_a_home_name": "La mia casa 1",
+    "CL_DV_OV_autoprogram_leveltype_none_minus": "",
+    "CL_DV_OV_recipe_detail_Intensity_Medium_copy": "",
+    "CL_DV_OV_autoprogram_leveltype_none_plus": "",
+    "CL_DISH_DESIGNER_preheat_auto_start_hint": "Questo programma include tutte le fasi di cottura di questa ricetta. Si avvia automaticamente quando inserisci il cibo nel forno e chiudi lo sportello.",
+    "CL_DV_HOB_settings_pop_sync_control": "Controllo sincrono"
 }

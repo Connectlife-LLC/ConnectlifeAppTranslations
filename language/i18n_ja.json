@@ -9380,9 +9380,6 @@
     "CL_CF_FM_fridge_photo_unavailable_title": "写真が表示できません。以下の点をご確認ください。",
     "CL_CF_FM_fridge_photo_unavailable_content": "1.「冷蔵庫画面 - 食品在庫」のカメラスイッチがオフになっています。\n2.デバイスのネットワーク接続に異常があります。\n3.冷蔵庫のドアが開いていない（カメラはドアが開いてから閉じられた後にのみ写真を撮影します）。",
     "CL_DV_OV_autoprogram_leveltype_none": "",
-    "CL_DV_OV_autoprogram_leveltype_none_minus": "",
-    "CL_DV_OV_autoprogram_leveltype_none_normal": "",
-    "CL_DV_OV_autoprogram_leveltype_none_plus": "",
     "CL_CF_energy_help_content_2_new": "日照量が十分な季節には、制御不能な負荷に太陽光発電を使用した後も、余剰電力が発生します。ヒートポンプをエネルギー管理システムに接続することで、余剰のグリーン電力を消費し、家計の節約に役立てることができます。",
     "CL_smart_energy_key": "1. AIエコ",
     "air_care_helps_1_content_n": "家全体の温度、湿度、空気質の状態をリアルタイムで監視し、ユーザーの好みに基づいて快適性の評価とリマインダーを提供します。",
@@ -9459,7 +9456,6 @@
     "CL_DISH_DESIGNER_removing_steam": "蒸気を取り除く",
     "CL_DISH_DESIGNER_oven_not_support_recipe_heating": "このオーブンは、このレシピの加熱設定に対応していません。",
     "CL_DISH_DESIGNER_bake_auto_start_hint": "食品をオーブンに入れてドアを閉めると、このプログラムは自動的に開始されます。",
-    "CL_DISH_DESIGNER_preheat_auto_start_hint": "予熱が完了したら、食品をオーブンに入れてドアを閉めてください。次のプログラムが自動的に開始されます。",
     "CL_DV_WM_SELECT_TUB_TO_USE": "使用するチューブを選択してください。",
     "CL_family_home_management": "家庭管理",
     "CL_family_add_new_home": "新しい家を追加する",
@@ -9585,5 +9581,10 @@
     "CL_DV_HOB_settings_pop_auto_timer_tips": "調理を開始すると、各ゾーンでタイマーが自動的に作動します。タイマーは、各ゾーンの加熱時間を計測します。",
     "CL_DV_HOB_settings_pop_auto_timer": "自動タイマー",
     "CL_family_add_a_new_home": "新しい家を追加する",
-    "CL_family_enter_a_home_name": "私の家 1"
+    "CL_family_enter_a_home_name": "私の家 1",
+    "CL_DV_OV_autoprogram_leveltype_none_minus": "しずか",
+    "CL_DV_OV_recipe_detail_Intensity_Medium_copy": "ミディアム",
+    "CL_DV_OV_autoprogram_leveltype_none_plus": "パワフル",
+    "CL_DISH_DESIGNER_preheat_auto_start_hint": "このプログラムには、このレシピのすべての焼き工程が含まれています。食材をオーブンに入れてドアを閉めると、自動的にプログラムが開始されます。",
+    "CL_DV_HOB_settings_pop_sync_control": "シンクロ制御"
 }
