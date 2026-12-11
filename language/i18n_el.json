@@ -9630,5 +9630,6 @@
     "CL_AI_camera_scan_tips_clothing": "Ρούχα — για συστάσεις για υφάσματα και πλύσιμο",
     "CL_AI_camera_scan_tips_care_labels": "Ετικέτες φροντίδας — για οδηγίες πλύσης",
     "CL_AI_camera_scan_tips_ingredients": "Υλικά — Συμβουλές μαγειρικής και προτάσεις συνταγών",
-    "CL_AI_camera_scan_tips_receipts": "Αποδείξεις — Προσθήκη τροφίμων στο απόθεμα τροφίμων"
+    "CL_AI_camera_scan_tips_receipts": "Αποδείξεις — Προσθήκη τροφίμων στο απόθεμα τροφίμων",
+    "enable_remote_start": "Ενεργοποίηση απομακρυσμένης εκκίνησης"
 }

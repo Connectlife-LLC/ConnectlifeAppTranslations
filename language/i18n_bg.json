@@ -9630,5 +9630,6 @@
     "CL_AI_camera_scan_tips_clothing": "Дрехи — за препоръки за платове и пране",
     "CL_AI_camera_scan_tips_care_labels": "Етикети за грижа — за инструкции за пране",
     "CL_AI_camera_scan_tips_ingredients": "Съставки — Съвети за готвене и предложения за рецепти",
-    "CL_AI_camera_scan_tips_receipts": "Касови бележки — Добавяне на храна към инвентара на храните"
+    "CL_AI_camera_scan_tips_receipts": "Касови бележки — Добавяне на храна към инвентара на храните",
+    "enable_remote_start": "Активиране на дистанционно стартиране"
 }

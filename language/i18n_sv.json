@@ -9630,5 +9630,6 @@
     "CL_AI_camera_scan_tips_clothing": "Kläder — för tyg- och tvättrekommendationer",
     "CL_AI_camera_scan_tips_care_labels": "Skötselråd – för tvättråd",
     "CL_AI_camera_scan_tips_ingredients": "Ingredienser — Matlagningstips och receptförslag",
-    "CL_AI_camera_scan_tips_receipts": "Kvitton — Lägg till mat i matinventariet"
+    "CL_AI_camera_scan_tips_receipts": "Kvitton — Lägg till mat i matinventariet",
+    "enable_remote_start": "Aktivera fjärrstart"
 }

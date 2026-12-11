@@ -9630,5 +9630,6 @@
     "CL_AI_camera_scan_tips_clothing": "Одяг — рекомендації щодо тканини та прання",
     "CL_AI_camera_scan_tips_care_labels": "Етикетки з інструкціями щодо догляду — для інструкцій з прання",
     "CL_AI_camera_scan_tips_ingredients": "Інгредієнти — поради щодо приготування та пропозиції рецептів",
-    "CL_AI_camera_scan_tips_receipts": "Квитанції — Додавання продуктів до інвентарю продуктів"
+    "CL_AI_camera_scan_tips_receipts": "Квитанції — Додавання продуктів до інвентарю продуктів",
+    "enable_remote_start": "Увімкнути віддалений запуск"
 }

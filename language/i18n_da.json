@@ -9630,5 +9630,6 @@
     "CL_AI_camera_scan_tips_clothing": "Tøj — for anbefalinger til stof og vasketøj",
     "CL_AI_camera_scan_tips_care_labels": "Vaskeanvisninger – til vaskeanvisninger",
     "CL_AI_camera_scan_tips_ingredients": "Ingredienser — Madlavningstips og opskriftsforslag",
-    "CL_AI_camera_scan_tips_receipts": "Kvitteringer — Tilføj mad til fødevarelageret"
+    "CL_AI_camera_scan_tips_receipts": "Kvitteringer — Tilføj mad til fødevarelageret",
+    "enable_remote_start": "Aktivér fjernstart"
 }

@@ -9630,5 +9630,6 @@
     "CL_AI_camera_scan_tips_clothing": "Giyim — kumaş ve yıkama önerileri için",
     "CL_AI_camera_scan_tips_care_labels": "Bakım etiketleri — çamaşır yıkama talimatları için",
     "CL_AI_camera_scan_tips_ingredients": "Malzemeler — Pişirme ipuçları ve tarif önerileri",
-    "CL_AI_camera_scan_tips_receipts": "Fişler — Yiyecek Envanterine Yiyecek Ekle"
+    "CL_AI_camera_scan_tips_receipts": "Fişler — Yiyecek Envanterine Yiyecek Ekle",
+    "enable_remote_start": "Uzaktan başlatmayı etkinleştirin"
 }

@@ -9630,5 +9630,6 @@
     "CL_AI_camera_scan_tips_clothing": "Одежда — рекомендации по выбору ткани и способам стирки.",
     "CL_AI_camera_scan_tips_care_labels": "Этикетки с инструкциями по уходу за бельем.",
     "CL_AI_camera_scan_tips_ingredients": "Ингредиенты — Советы по приготовлению и рекомендации по рецептам",
-    "CL_AI_camera_scan_tips_receipts": "Чеки — Добавить продукты в список продуктов"
+    "CL_AI_camera_scan_tips_receipts": "Чеки — Добавить продукты в список продуктов",
+    "enable_remote_start": "Включить удаленный запуск"
 }

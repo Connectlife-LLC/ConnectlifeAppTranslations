@@ -1099,7 +1099,7 @@
     "white": "सफ़ेद",
     "sparkling": "शानदार",
     "rose": "गुलाब",
-    "dessert": "Dessert",
+    "dessert": "मिठाई",
     "fortified": "दृढ़",
     "wine_name": "शराब का नाम",
     "red_wine": "रेड वाइन",
@@ -9630,5 +9630,6 @@
     "CL_AI_camera_scan_tips_clothing": "कपड़े — कपड़े और धुलाई संबंधी सुझावों के लिए",
     "CL_AI_camera_scan_tips_care_labels": "देखभाल संबंधी लेबल — कपड़े धोने के निर्देशों के लिए",
     "CL_AI_camera_scan_tips_ingredients": "सामग्री — खाना पकाने के टिप्स और रेसिपी के सुझाव",
-    "CL_AI_camera_scan_tips_receipts": "रसीदें — खाद्य सामग्री को खाद्य भंडार में जोड़ें"
+    "CL_AI_camera_scan_tips_receipts": "रसीदें — खाद्य सामग्री को खाद्य भंडार में जोड़ें",
+    "enable_remote_start": "रिमोट स्टार्ट सक्षम करें"
 }

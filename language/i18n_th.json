@@ -9630,5 +9630,6 @@
     "CL_AI_camera_scan_tips_clothing": "เสื้อผ้า — สำหรับคำแนะนำเกี่ยวกับเนื้อผ้าและวิธีการซัก",
     "CL_AI_camera_scan_tips_care_labels": "ฉลากดูแลรักษา — สำหรับคำแนะนำในการซักผ้า",
     "CL_AI_camera_scan_tips_ingredients": "ส่วนผสม — เคล็ดลับการทำอาหารและคำแนะนำสูตรอาหาร",
-    "CL_AI_camera_scan_tips_receipts": "ใบเสร็จรับเงิน — เพิ่มอาหารลงในสินค้าคงคลังอาหาร"
+    "CL_AI_camera_scan_tips_receipts": "ใบเสร็จรับเงิน — เพิ่มอาหารลงในสินค้าคงคลังอาหาร",
+    "enable_remote_start": "เปิดใช้งานการสตาร์ทระยะไกล"
 }

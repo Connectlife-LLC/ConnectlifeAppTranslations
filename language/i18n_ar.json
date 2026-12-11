@@ -9630,5 +9630,6 @@
     "CL_AI_camera_scan_tips_clothing": "الملابس - للحصول على توصيات بشأن نوع القماش والغسيل",
     "CL_AI_camera_scan_tips_care_labels": "ملصقات العناية - لتعليمات الغسيل",
     "CL_AI_camera_scan_tips_ingredients": "المكونات — نصائح للطبخ واقتراحات للوصفات",
-    "CL_AI_camera_scan_tips_receipts": "الإيصالات — إضافة الطعام إلى مخزون الطعام"
+    "CL_AI_camera_scan_tips_receipts": "الإيصالات — إضافة الطعام إلى مخزون الطعام",
+    "enable_remote_start": "تفعيل التشغيل عن بُعد"
 }

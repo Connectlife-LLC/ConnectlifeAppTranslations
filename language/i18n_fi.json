@@ -9630,5 +9630,6 @@
     "CL_AI_camera_scan_tips_clothing": "Vaatteet — kangas- ja pesusuositukset",
     "CL_AI_camera_scan_tips_care_labels": "Hoito-ohjeet – pesuohjeet",
     "CL_AI_camera_scan_tips_ingredients": "Ainekset — Ruoanlaittovinkkejä ja reseptiehdotuksia",
-    "CL_AI_camera_scan_tips_receipts": "Kuitit — Lisää ruokaa ruokavarastoon"
+    "CL_AI_camera_scan_tips_receipts": "Kuitit — Lisää ruokaa ruokavarastoon",
+    "enable_remote_start": "Ota käyttöön etäkäynnistys"
 }

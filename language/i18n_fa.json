@@ -9630,5 +9630,6 @@
     "CL_AI_camera_scan_tips_clothing": "لباس - برای پارچه و توصیه‌های شستشو",
     "CL_AI_camera_scan_tips_care_labels": "برچسب‌های مراقبتی - برای دستورالعمل‌های شستشو",
     "CL_AI_camera_scan_tips_ingredients": "مواد لازم - نکات آشپزی و پیشنهادات دستور غذا",
-    "CL_AI_camera_scan_tips_receipts": "رسیدها - اضافه کردن غذا به موجودی غذا"
+    "CL_AI_camera_scan_tips_receipts": "رسیدها - اضافه کردن غذا به موجودی غذا",
+    "enable_remote_start": "فعال کردن شروع از راه دور"
 }

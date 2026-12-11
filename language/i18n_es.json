@@ -9630,5 +9630,6 @@
     "CL_AI_camera_scan_tips_clothing": "Ropa: recomendaciones sobre tejidos y lavado",
     "CL_AI_camera_scan_tips_care_labels": "Etiquetas de cuidado — para instrucciones de lavado",
     "CL_AI_camera_scan_tips_ingredients": "Ingredientes — Consejos de cocina y sugerencias de recetas",
-    "CL_AI_camera_scan_tips_receipts": "Recibos: Añadir alimentos al inventario de alimentos."
+    "CL_AI_camera_scan_tips_receipts": "Recibos: Añadir alimentos al inventario de alimentos.",
+    "enable_remote_start": "Habilitar Inicio Remoto"
 }

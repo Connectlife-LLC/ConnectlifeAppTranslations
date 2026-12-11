@@ -9630,5 +9630,6 @@
     "CL_AI_camera_scan_tips_clothing": "衣類 ― 生地と洗濯に関する推奨事項",
     "CL_AI_camera_scan_tips_care_labels": "洗濯表示ラベル - 洗濯方法",
     "CL_AI_camera_scan_tips_ingredients": "材料 ― 調理のコツとレシピの提案",
-    "CL_AI_camera_scan_tips_receipts": "レシート — 食品を食品在庫に追加する"
+    "CL_AI_camera_scan_tips_receipts": "レシート — 食品を食品在庫に追加する",
+    "enable_remote_start": "リモートスタートを有効にする"
 }

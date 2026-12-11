@@ -9630,5 +9630,6 @@
     "CL_AI_camera_scan_tips_clothing": "Kleidung – Empfehlungen zu Stoffen und Waschen",
     "CL_AI_camera_scan_tips_care_labels": "Pflegeetiketten – für Waschanweisungen",
     "CL_AI_camera_scan_tips_ingredients": "Zutaten – Kochtipps und Rezeptvorschläge",
-    "CL_AI_camera_scan_tips_receipts": "Quittungen – Lebensmittel zum Lebensmittelbestand hinzufügen"
+    "CL_AI_camera_scan_tips_receipts": "Quittungen – Lebensmittel zum Lebensmittelbestand hinzufügen",
+    "enable_remote_start": "Fernstart aktivieren"
 }
