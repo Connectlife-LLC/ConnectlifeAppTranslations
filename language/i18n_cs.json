@@ -9630,5 +9630,6 @@
     "CL_AI_camera_scan_tips_clothing": "Oblečení – doporučení pro látky a praní",
     "CL_AI_camera_scan_tips_care_labels": "Etikety pro péči – pokyny pro praní",
     "CL_AI_camera_scan_tips_ingredients": "Ingredience – Tipy na vaření a návrhy receptů",
-    "CL_AI_camera_scan_tips_receipts": "Účtenky – Přidání potravin do inventáře potravin"
+    "CL_AI_camera_scan_tips_receipts": "Účtenky – Přidání potravin do inventáře potravin",
+    "enable_remote_start": "Povolit vzdálené spuštění"
 }

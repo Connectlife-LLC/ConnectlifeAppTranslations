@@ -9630,5 +9630,6 @@
     "CL_AI_camera_scan_tips_clothing": "Облека — за препораки за ткаенина и перење",
     "CL_AI_camera_scan_tips_care_labels": "Етикети за нега — за упатства за перење",
     "CL_AI_camera_scan_tips_ingredients": "Состојки — совети за готвење и предлози за рецепти",
-    "CL_AI_camera_scan_tips_receipts": "Приходи — Додај храна во инвентарот за храна"
+    "CL_AI_camera_scan_tips_receipts": "Приходи — Додај храна во инвентарот за храна",
+    "enable_remote_start": "Овозможи далечинско стартување"
 }

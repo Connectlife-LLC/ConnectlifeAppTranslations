@@ -9630,5 +9630,6 @@
     "CL_AI_camera_scan_tips_clothing": "의류 - 소재 및 세탁 방법 추천",
     "CL_AI_camera_scan_tips_care_labels": "세탁 방법 안내 라벨",
     "CL_AI_camera_scan_tips_ingredients": "재료 — 요리 팁 및 레시피 제안",
-    "CL_AI_camera_scan_tips_receipts": "영수증 — 식품 재고 목록에 식품 추가"
+    "CL_AI_camera_scan_tips_receipts": "영수증 — 식품 재고 목록에 식품 추가",
+    "enable_remote_start": "원격 시작 활성화"
 }

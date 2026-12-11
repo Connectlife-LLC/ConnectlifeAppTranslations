@@ -9630,5 +9630,6 @@
     "CL_AI_camera_scan_tips_clothing": "Vêtements — recommandations concernant le tissu et le lavage",
     "CL_AI_camera_scan_tips_care_labels": "Étiquettes d'entretien — pour les instructions de lavage",
     "CL_AI_camera_scan_tips_ingredients": "Ingrédients — Conseils de cuisine et suggestions de recettes",
-    "CL_AI_camera_scan_tips_receipts": "Reçus — Ajouter des aliments à l'inventaire alimentaire"
+    "CL_AI_camera_scan_tips_receipts": "Reçus — Ajouter des aliments à l'inventaire alimentaire",
+    "enable_remote_start": "Activer le démarrage à distance"
 }

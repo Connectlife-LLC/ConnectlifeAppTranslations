@@ -9630,5 +9630,6 @@
     "CL_AI_camera_scan_tips_clothing": "Киім — мата және жуу бойынша ұсыныстар үшін",
     "CL_AI_camera_scan_tips_care_labels": "Күтім белгілері — кір жуу нұсқаулары үшін",
     "CL_AI_camera_scan_tips_ingredients": "Құрамы — Пісіру бойынша кеңестер және рецепт бойынша ұсыныстар",
-    "CL_AI_camera_scan_tips_receipts": "Түбіртектер — Азық-түлік қорына азық-түлік қосу"
+    "CL_AI_camera_scan_tips_receipts": "Түбіртектер — Азық-түлік қорына азық-түлік қосу",
+    "enable_remote_start": "Қашықтан іске қосуды қосу"
 }

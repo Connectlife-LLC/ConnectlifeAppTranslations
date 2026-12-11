@@ -9630,5 +9630,6 @@
     "CL_AI_camera_scan_tips_clothing": "Oblačila – za priporočila glede tkanin in pranja",
     "CL_AI_camera_scan_tips_care_labels": "Etikete za nego – za navodila za pranje perila",
     "CL_AI_camera_scan_tips_ingredients": "Sestavine – Nasveti za kuhanje in predlogi receptov",
-    "CL_AI_camera_scan_tips_receipts": "Računi – Dodajte hrano v zalogo hrane"
+    "CL_AI_camera_scan_tips_receipts": "Računi – Dodajte hrano v zalogo hrane",
+    "enable_remote_start": "Omogoči daljinski zagon"
 }

@@ -9630,5 +9630,6 @@
     "CL_AI_camera_scan_tips_clothing": "Odjeća — za preporuke za tkaninu i pranje",
     "CL_AI_camera_scan_tips_care_labels": "Etikete za njegu - za upute o pranju rublja",
     "CL_AI_camera_scan_tips_ingredients": "Sastojci — Savjeti za kuhanje i prijedlozi recepata",
-    "CL_AI_camera_scan_tips_receipts": "Računi — Dodajte hranu u inventar hrane"
+    "CL_AI_camera_scan_tips_receipts": "Računi — Dodajte hranu u inventar hrane",
+    "enable_remote_start": "Omogući daljinsko pokretanje"
 }

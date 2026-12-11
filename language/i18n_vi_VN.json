@@ -9630,5 +9630,6 @@
     "CL_AI_camera_scan_tips_clothing": "Quần áo — về chất liệu và khuyến nghị giặt giũ",
     "CL_AI_camera_scan_tips_care_labels": "Nhãn hướng dẫn giặt ủi — hướng dẫn giặt giũ",
     "CL_AI_camera_scan_tips_ingredients": "Nguyên liệu — Mẹo nấu ăn và gợi ý công thức",
-    "CL_AI_camera_scan_tips_receipts": "Biên lai — Thêm thực phẩm vào kho thực phẩm"
+    "CL_AI_camera_scan_tips_receipts": "Biên lai — Thêm thực phẩm vào kho thực phẩm",
+    "enable_remote_start": "Bật khởi động từ xa"
 }

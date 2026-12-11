@@ -7065,7 +7065,7 @@
     "lunch": "lunsj",
     "dinner": "Middag",
     "starter": "forrett",
-    "main": "hoved-",
+    "main": "hovedrett",
     "side": "side",
     "CL_DV_WM_dose_aid": "Dosehjelp",
     "CL_CF_CS_refesh_frequently_limit": "Vennligst ikke oppdater WiFi ofte",
@@ -9630,5 +9630,6 @@
     "CL_AI_camera_scan_tips_clothing": "Klær – for anbefalinger for stoff og vaskeanvisning",
     "CL_AI_camera_scan_tips_care_labels": "Vaskeanvisninger – for vaskeanvisning",
     "CL_AI_camera_scan_tips_ingredients": "Ingredienser – Matlagingstips og oppskriftsforslag",
-    "CL_AI_camera_scan_tips_receipts": "Kvitteringer – Legg til mat i matbeholdningen"
+    "CL_AI_camera_scan_tips_receipts": "Kvitteringer – Legg til mat i matbeholdningen",
+    "enable_remote_start": "Aktiver fjernstart"
 }

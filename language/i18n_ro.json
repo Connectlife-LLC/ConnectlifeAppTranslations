@@ -9630,5 +9630,6 @@
     "CL_AI_camera_scan_tips_clothing": "Îmbrăcăminte — pentru recomandări privind țesăturile și spălarea",
     "CL_AI_camera_scan_tips_care_labels": "Etichete de îngrijire — pentru instrucțiuni de spălare",
     "CL_AI_camera_scan_tips_ingredients": "Ingrediente — Sfaturi culinare și sugestii de rețete",
-    "CL_AI_camera_scan_tips_receipts": "Chitanțe — Adăugați alimente la inventarul de alimente"
+    "CL_AI_camera_scan_tips_receipts": "Chitanțe — Adăugați alimente la inventarul de alimente",
+    "enable_remote_start": "Activează pornirea de la distanță"
 }

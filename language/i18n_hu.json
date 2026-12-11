@@ -9630,5 +9630,6 @@
     "CL_AI_camera_scan_tips_clothing": "Ruházat – az anyagokra és mosási javaslatokra vonatkozóan",
     "CL_AI_camera_scan_tips_care_labels": "Kezelési címkék – mosási utasításokhoz",
     "CL_AI_camera_scan_tips_ingredients": "Hozzávalók – Főzési tippek és receptjavaslatok",
-    "CL_AI_camera_scan_tips_receipts": "Bevételek – Élelmiszer hozzáadása az élelmiszerkészlethez"
+    "CL_AI_camera_scan_tips_receipts": "Bevételek – Élelmiszer hozzáadása az élelmiszerkészlethez",
+    "enable_remote_start": "Távoli indítás engedélyezése"
 }

@@ -9630,5 +9630,6 @@
     "CL_AI_camera_scan_tips_clothing": "Clothing — for fabric and washing recommendations",
     "CL_AI_camera_scan_tips_care_labels": "Care labels — for laundry instructions",
     "CL_AI_camera_scan_tips_ingredients": "Ingredients — Cooking tips and recipe suggestions",
-    "CL_AI_camera_scan_tips_receipts": "Receipts — Add food to food Inventory"
+    "CL_AI_camera_scan_tips_receipts": "Receipts — Add food to food Inventory",
+    "enable_remote_start": "Enable Remote start"
 }

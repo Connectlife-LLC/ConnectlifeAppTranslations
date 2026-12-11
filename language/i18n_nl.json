@@ -9630,5 +9630,6 @@
     "CL_AI_camera_scan_tips_clothing": "Kleding — voor stof- en wasadviezen",
     "CL_AI_camera_scan_tips_care_labels": "Wasvoorschriften — voor wasinstructies",
     "CL_AI_camera_scan_tips_ingredients": "Ingrediënten — Kooktips en receptsuggesties",
-    "CL_AI_camera_scan_tips_receipts": "Bonnen — Voeg voedsel toe aan de voedselvoorraad"
+    "CL_AI_camera_scan_tips_receipts": "Bonnen — Voeg voedsel toe aan de voedselvoorraad",
+    "enable_remote_start": "Externe start inschakelen"
 }

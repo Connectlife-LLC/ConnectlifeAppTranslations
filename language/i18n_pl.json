@@ -9630,5 +9630,6 @@
     "CL_AI_camera_scan_tips_clothing": "Odzież — zalecenia dotyczące tkanin i prania",
     "CL_AI_camera_scan_tips_care_labels": "Etykiety pielęgnacyjne — instrukcje prania",
     "CL_AI_camera_scan_tips_ingredients": "Składniki — porady kulinarne i propozycje przepisów",
-    "CL_AI_camera_scan_tips_receipts": "Paragony — dodawanie żywności do zapasów żywności"
+    "CL_AI_camera_scan_tips_receipts": "Paragony — dodawanie żywności do zapasów żywności",
+    "enable_remote_start": "Włącz zdalne uruchamianie"
 }
