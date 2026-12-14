@@ -2450,7 +2450,7 @@
     "dhw_key": "DHW",
     "holiday_start_in_days": "Starting in ## days",
     "end_time_forever_key": "Forever",
-    "duct_power_statistics": "Device statistics",
+    "duct_power_statistics": "Statistics",
     "dimmer": "Dimmer",
     "swing_des": "The air conditioner makes the air temperature more uniform and comfortable by blowing air up and down.",
     "beep_des": "Mute the buzzer for a quieter environment.",
@@ -4656,7 +4656,7 @@
     "CL_SL_CM_drum_clean_wash_cycles": "wash cycles",
     "CL_SL_CM_drum_clean_recommended_cycles": "recommended drum clean after ** washes, you can set it in the device page",
     "CL_SL_CM_progam_send_warning2": "Sorry, the program can not send, please turn your device on.",
-    "CL_SL_CM_energy_monitor": "GO TO DEVICE STATISTICS",
+    "CL_SL_CM_energy_monitor": "GO TO STATISTICS",
     "CL_CF_CS_tuya_dehumidifier_select_name_1": "Name as D**CW, like D12CW, D16CW",
     "CL_CF_CS_tuya_dehumidifier_select_name_2": "Name as DH-**, like DH-12W, DH-16W",
     "CL_CF_CS_searching_device_near_you": "Searching for devices near you",
@@ -4868,7 +4868,7 @@
     "CL_TV_USER_login_with_qrcode": "LOGIN WITH QR CODE",
     "CL_TV_USER_new_to_connectlife": "NEW TO CONNECTLIFE",
     "CL_TV_USER_scan_with": "Scan with the ConnectLife mobile app",
-    "CL_TV_DV_device_statistics": "Device statistics",
+    "CL_TV_DV_device_statistics": "Statistics",
     "CL_TV_AM_empty_scene": "Try adding the one-click start feature, like Coming Home Mode, on your mobile phone, and it will seamlessly sync to display on your TV!",
     "CL_TV_AC_user_account": "User Account",
     "CL_TV_AC_register_by_cl": "Register by \"ConnectLife\" app on your mobile.",
@@ -9630,5 +9630,6 @@
     "CL_AI_camera_scan_tips_clothing": "Clothing — for fabric and washing recommendations",
     "CL_AI_camera_scan_tips_care_labels": "Care labels — for laundry instructions",
     "CL_AI_camera_scan_tips_ingredients": "Ingredients — Cooking tips and recipe suggestions",
-    "CL_AI_camera_scan_tips_receipts": "Receipts — Add food to food Inventory"
+    "CL_AI_camera_scan_tips_receipts": "Receipts — Add food to food Inventory",
+    "enable_remote_start": "Enable Remote start"
 }
